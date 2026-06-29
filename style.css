@@ -1,0 +1,197 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    transition:0.3s;
+}
+
+.container{
+    width:500px;
+    background:white;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:20px;
+}
+
+h1{
+    font-size:28px;
+}
+
+#themeToggle{
+    border:none;
+    padding:10px;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+.input-section{
+    display:flex;
+    gap:10px;
+    margin-bottom:15px;
+}
+
+input{
+    flex:1;
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:6px;
+    outline:none;
+}
+
+input:focus{
+    border-color:#007bff;
+}
+
+#addBtn{
+    background:#007bff;
+    color:white;
+    border:none;
+    padding:12px 18px;
+    border-radius:6px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+#addBtn:hover{
+    background:#0056b3;
+}
+
+#taskCount{
+    margin-bottom:15px;
+    font-weight:bold;
+}
+
+.filters{
+    display:flex;
+    gap:10px;
+    margin-bottom:15px;
+}
+
+.filter-btn{
+    border:none;
+    padding:8px 12px;
+    border-radius:6px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.filter-btn.active{
+    background:#007bff;
+    color:white;
+}
+
+ul{
+    list-style:none;
+}
+
+li{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:12px;
+    background:#f1f1f1;
+    border-radius:6px;
+    margin-bottom:10px;
+    transition:0.3s;
+    cursor:grab;
+}
+
+li:hover{
+    transform:scale(1.02);
+}
+
+.dragging{
+    opacity:0.5;
+}
+
+.task-text{
+    flex:1;
+    cursor:pointer;
+}
+
+.completed{
+    text-decoration:line-through;
+    color:gray;
+}
+
+.actions{
+    display:flex;
+    gap:5px;
+}
+
+.edit-btn{
+    background:orange;
+    color:white;
+    border:none;
+    padding:6px 10px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.delete-btn{
+    background:red;
+    color:white;
+    border:none;
+    padding:6px 10px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+#emptyState{
+    text-align:center;
+    color:gray;
+    margin-top:10px;
+    display:none;
+}
+
+/* DARK MODE */
+
+body.dark{
+    background:#121212;
+    color:white;
+}
+
+body.dark .container{
+    background:#1e1e1e;
+}
+
+body.dark li{
+    background:#2c2c2c;
+}
+
+body.dark input{
+    background:#2c2c2c;
+    color:white;
+    border:1px solid #555;
+}
+
+body.dark .filter-btn{
+    background:#333;
+    color:white;
+}
+
+body.dark .filter-btn.active{
+    background:#007bff;
+}
+
+body.dark #themeToggle{
+    background:#333;
+    color:white;
+}
